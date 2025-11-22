@@ -1,0 +1,6 @@
+@MiniWebServices_HostAddress = http://localhost:5141
+
+GET {{MiniWebServices_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
